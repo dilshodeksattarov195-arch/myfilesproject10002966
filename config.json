@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filterconnect",
+        "uuid": 29161712,
+        "checksum": "f0q09g"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
